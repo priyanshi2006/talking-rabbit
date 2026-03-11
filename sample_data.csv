@@ -1,0 +1,37 @@
+Hotel,City,Month,Revenue,Occupancy
+The Grand Palace,Mumbai,January,1200000,82
+The Grand Palace,Mumbai,February,950000,74
+The Grand Palace,Mumbai,March,1100000,79
+The Grand Palace,Mumbai,April,870000,68
+The Grand Palace,Mumbai,May,760000,61
+The Grand Palace,Mumbai,June,820000,65
+Sea Breeze Resort,Goa,January,1850000,91
+Sea Breeze Resort,Goa,February,2100000,95
+Sea Breeze Resort,Goa,March,1950000,93
+Sea Breeze Resort,Goa,April,1400000,80
+Sea Breeze Resort,Goa,May,800000,62
+Sea Breeze Resort,Goa,June,750000,58
+Heritage Haveli,Jaipur,January,980000,76
+Heritage Haveli,Jaipur,February,1050000,80
+Heritage Haveli,Jaipur,March,1120000,83
+Heritage Haveli,Jaipur,April,870000,69
+Heritage Haveli,Jaipur,May,620000,55
+Heritage Haveli,Jaipur,June,580000,52
+Skyline Suites,Bangalore,January,1350000,84
+Skyline Suites,Bangalore,February,1200000,79
+Skyline Suites,Bangalore,March,1400000,86
+Skyline Suites,Bangalore,April,1150000,75
+Skyline Suites,Bangalore,May,1050000,71
+Skyline Suites,Bangalore,June,980000,68
+The Pearl,Chennai,January,890000,72
+The Pearl,Chennai,February,820000,68
+The Pearl,Chennai,March,950000,75
+The Pearl,Chennai,April,780000,63
+The Pearl,Chennai,May,710000,59
+The Pearl,Chennai,June,690000,57
+Mountain Retreat,Shimla,January,650000,70
+Mountain Retreat,Shimla,February,720000,74
+Mountain Retreat,Shimla,March,980000,85
+Mountain Retreat,Shimla,April,1100000,88
+Mountain Retreat,Shimla,May,1250000,91
+Mountain Retreat,Shimla,June,1400000,94
